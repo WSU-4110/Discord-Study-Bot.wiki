@@ -1,4 +1,4 @@
-Welcome to the Discord-Study-Bot wiki!
+## Welcome to the Discord-Study-Bot wiki!
 
 Our app assists students attend class, submit homework on time, search the internet and play study music.
 
