@@ -1,4 +1,3 @@
-##  Date: January 23, 2021 
 ##  Meeting Duration: 7:30pm – 8:15pm
 
 ### Key Points of the Meeting:
