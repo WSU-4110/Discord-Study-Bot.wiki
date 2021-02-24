@@ -1,5 +1,4 @@
 **Wiki**
-
 * [Home](https://github.com/WSU-4110/Discord-Study-Bot/wiki)
 
 **Sprint Plans**
@@ -9,4 +8,8 @@
 * [Sprint 1 Retro](https://github.com/WSU-4110/Discord-Study-Bot/wiki/Sprint-1-Retro)
 
 **Meeting Minutes**
+* [1/23](https://github.com/WSU-4110/Discord-Study-Bot/wiki/January-23)
+* [1/26](https://github.com/WSU-4110/Discord-Study-Bot/wiki/January-26)
+* [1/30](https://github.com/WSU-4110/Discord-Study-Bot/wiki/January-30)
+* [2/9](https://github.com/WSU-4110/Discord-Study-Bot/wiki/February-9)
 
