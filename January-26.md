@@ -2,4 +2,4 @@
 ## Key Points of the Meeting:
 * Talked about milestones
 * Did a practice run of the presentation 
-* Rework slides/timing
+* Reworked slides/timing
