@@ -4,6 +4,8 @@
 **Sprint Plans**
 * [Sprint 1 Plan](https://github.com/WSU-4110/Discord-Study-Bot/wiki/Sprint-1-Plan)
 
+* [Sprint 2 Plan](https://github.com/WSU-4110/Discord-Study-Bot/wiki/Sprint-2-Plan)
+
 **Sprint Retrospectives**
 * [Sprint 1 Retro](https://github.com/WSU-4110/Discord-Study-Bot/wiki/Sprint-1-Retro)
 
