@@ -1,4 +1,4 @@
-##  Meeting Duration: 08:00pm – 10:00pm
+##  Meeting Duration: 8:00pm – 10:00pm
 
 ### Daily Standup:
 * All: Continuing to document code
