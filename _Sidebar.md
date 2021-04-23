@@ -40,5 +40,8 @@
 * [4/8](https://github.com/WSU-4110/Discord-Study-Bot/wiki/April-8)
 * [4/13](https://github.com/WSU-4110/Discord-Study-Bot/wiki/April-13)
 * [4/15](https://github.com/WSU-4110/Discord-Study-Bot/wiki/April-15)
+* [4/20](https://github.com/WSU-4110/Discord-Study-Bot/wiki/April-20)
+* [4/21](https://github.com/WSU-4110/Discord-Study-Bot/wiki/April-21)
+* [4/22](https://github.com/WSU-4110/Discord-Study-Bot/wiki/April-22)
 
 
