@@ -16,4 +16,7 @@
 * [1/30](https://github.com/WSU-4110/Discord-Study-Bot/wiki/January-30)
 * [2/9](https://github.com/WSU-4110/Discord-Study-Bot/wiki/February-9)
 * [2/19](https://github.com/WSU-4110/Discord-Study-Bot/wiki/February-19)
+* [2/20](https://github.com/WSU-4110/Discord-Study-Bot/wiki/February-20)
+* [2/21](https://github.com/WSU-4110/Discord-Study-Bot/wiki/February-21)
+* [2/22](https://github.com/WSU-4110/Discord-Study-Bot/wiki/February-22)
 
