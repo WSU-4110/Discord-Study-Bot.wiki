@@ -9,6 +9,7 @@
 **Sprint Retrospectives**
 * [Sprint 1 Retro](https://github.com/WSU-4110/Discord-Study-Bot/wiki/Sprint-1-Retro)
 * [Sprint 2 Retro](https://github.com/WSU-4110/Discord-Study-Bot/wiki/Sprint-2-Retro)
+* [Sprint 3 Retro](https://github.com/WSU-4110/Discord-Study-Bot/wiki/Sprint-3-Retro)
 
 **Meeting Minutes**
 * [1/23](https://github.com/WSU-4110/Discord-Study-Bot/wiki/January-23)
