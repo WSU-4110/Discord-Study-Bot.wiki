@@ -2,7 +2,7 @@
 
 ### Daily Standup:
 * All: Minor bug fixes, consider future features to work on
-* Adi: Continued researched on Selenium 
+* Finalized unit test 
 * Must add Travis CI
 
 ### Key Points of the Meeting:
