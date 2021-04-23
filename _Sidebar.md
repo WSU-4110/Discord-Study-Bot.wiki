@@ -35,4 +35,10 @@
 * [3/9](https://github.com/WSU-4110/Discord-Study-Bot/wiki/March-9)
 * [3/10](https://github.com/WSU-4110/Discord-Study-Bot/wiki/March-10)
 * [3/11](https://github.com/WSU-4110/Discord-Study-Bot/wiki/March-11)
+* [3/31](https://github.com/WSU-4110/Discord-Study-Bot/wiki/March-31)
+* [4/6](https://github.com/WSU-4110/Discord-Study-Bot/wiki/April-6)
+* [4/8](https://github.com/WSU-4110/Discord-Study-Bot/wiki/April-8)
+* [4/13](https://github.com/WSU-4110/Discord-Study-Bot/wiki/April-13)
+* [4/15](https://github.com/WSU-4110/Discord-Study-Bot/wiki/April-15)
+
 
